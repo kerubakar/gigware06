@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment files
+.env
+*.env
+backend/.env
+
+# Build outputs
+admin-web/build/
+admin-web/.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Temp/script files
+*.ps1
+*.log
+
+# Expo / React Native
+user-app/.expo/
+user-app/dist/
